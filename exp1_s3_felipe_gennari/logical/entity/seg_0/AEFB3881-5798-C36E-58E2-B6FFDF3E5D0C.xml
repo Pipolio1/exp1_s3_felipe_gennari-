@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="AEFB3881-5798-C36E-58E2-B6FFDF3E5D0C" name="ANEXO">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 05:10:58 UTC</createdTime>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<engineerTo>
+<item key="E05B33AD-15ED-38EE-F135-F7C89D553265" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="codigo_anexo" id="751F13F2-C008-6946-81FF-CE78FC8C35DF">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 05:48:38 UTC</createdTime>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<engineerTo>
+<item key="E05B33AD-15ED-38EE-F135-F7C89D553265" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_inicio" id="CDD3FF31-4741-B8BD-F5DB-29E43067CF3B">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 05:49:02 UTC</createdTime>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<engineerTo>
+<item key="E05B33AD-15ED-38EE-F135-F7C89D553265" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_termino" id="F0CC27A5-2943-2135-64D6-A9F5B22851BF">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 05:49:45 UTC</createdTime>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<engineerTo>
+<item key="E05B33AD-15ED-38EE-F135-F7C89D553265" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="observaciones" id="A01C51B1-9AB0-325A-1E5E-1E8CF2DDEAD5">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 05:50:09 UTC</createdTime>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<engineerTo>
+<item key="E05B33AD-15ED-38EE-F135-F7C89D553265" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_contrato" id="DC446A57-9DA5-6576-34D0-D02FCD392B6C">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:24:48 UTC</createdTime>
+<generatorID>69DFD1FE-F5E0-D082-AAE3-77DE21356696</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<engineerTo>
+<item key="E05B33AD-15ED-38EE-F135-F7C89D553265" value="true"/>
+</engineerTo>
+<referedAttribute>60E284DC-D47B-7AD7-067A-1F02714197A5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="AE6E82AD-BB49-7997-EADA-D9952DBD7669" name="ANEXO PK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 05:48:59 UTC</createdTime>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<engineerTo>
+<item key="E05B33AD-15ED-38EE-F135-F7C89D553265" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>751F13F2-C008-6946-81FF-CE78FC8C35DF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

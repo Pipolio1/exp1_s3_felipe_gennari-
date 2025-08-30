@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="HabitacionResidente" directorySegmentName="seg_0" id="78BCF82B-A3BD-734A-7A71-E23264A3A191">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:20:23 UTC</createdTime>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<engineerTo>
+<item key="E05B33AD-15ED-38EE-F135-F7C89D553265" value="true"/>
+</engineerTo>
+<sourcePk>D13149B6-2201-ED34-03F3-7D0EE42B3159</sourcePk>
+<targetPk>30851854-AB79-97D8-1603-D1799EA3FA71</targetPk>
+<identifying>false</identifying>
+<nameOnSource>esta ocupado por:</nameOnSource>
+<nameOnTarget>ocupa:</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>DBE3D9B2-9CED-A1B3-4399-EE03FD60A4B4</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>B706AD74-21AC-42A7-DAA7-DE52039A75CE</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

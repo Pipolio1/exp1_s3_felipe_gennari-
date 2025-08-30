@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="ApoderadoContrato" directorySegmentName="seg_0" id="5462986A-B552-3781-078D-CF82BB808832">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:28:17 UTC</createdTime>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<engineerTo>
+<item key="E05B33AD-15ED-38EE-F135-F7C89D553265" value="true"/>
+</engineerTo>
+<sourcePk>2E6F3454-6F96-4099-F833-503CD879B20A</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>firma:</nameOnSource>
+<nameOnTarget>es firmado por:</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B273395F-6A65-F9BB-D0C9-7C0CBD476003</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>DE94CC43-DA96-94E3-0567-D68416DFB3B0</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

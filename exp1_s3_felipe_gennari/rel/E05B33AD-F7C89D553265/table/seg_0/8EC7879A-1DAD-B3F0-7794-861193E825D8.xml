@@ -1,0 +1,109 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8EC7879A-1DAD-B3F0-7794-861193E825D8" name="ANEXO">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>AEFB3881-5798-C36E-58E2-B6FFDF3E5D0C</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="codigo_anexo" id="2C46900F-8D3D-8797-8D33-9F646077D8BC">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>751F13F2-C008-6946-81FF-CE78FC8C35DF</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_inicio" id="B02D2715-C2FC-817E-E351-27AC89040612">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>CDD3FF31-4741-B8BD-F5DB-29E43067CF3B</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_termino" id="AE4DFF77-72B1-A63D-3817-A3E8E0D32A80">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>F0CC27A5-2943-2135-64D6-A9F5B22851BF</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="observaciones" id="2959B681-C1C2-34CA-1A72-AA51EAF315B7">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>A01C51B1-9AB0-325A-1E5E-1E8CF2DDEAD5</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CONTRATO_id_contrato" id="4DC26AA4-7E09-06E3-D750-7DE782D7585E">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>DC446A57-9DA5-6576-34D0-D02FCD392B6C</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EEDA3F03-26DE-4925-AF6D-5519CD982697" referredColumn="B6E5FC07-92C9-FC78-F5D6-549EB1BDFA38"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A5762A92-67E5-96E2-0BFA-9E3D8A52B35F" name="ANEXO_PK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>AE6E82AD-BB49-7997-EADA-D9952DBD7669</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2C46900F-8D3D-8797-8D33-9F646077D8BC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="799EB3FA-8C04-E205-4947-3607F013A9BB" name="ANEXO_CONTRATO_FK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>69DFD1FE-F5E0-D082-AAE3-77DE21356696</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4DC26AA4-7E09-06E3-D750-7DE782D7585E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="379701D7-4D8F-CEDA-9401-280DD8994A29" name="ANEXO_RESIDENTE_FK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>29B4BC8C-41D1-A4C4-5780-ABBBB9CA36D8</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+</indexes>
+</Table>

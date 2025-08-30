@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="45AA8E1A-BFE0-B9C2-D4AE-C366779FA52B" name="RESIDENCIA">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>FD207077-67DB-F3C6-B9DB-2C3914FA44FF</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="codigo_residencia" id="3E06AFC7-D185-13BB-37B8-19A193E0B0DD">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>D1AD54EB-177A-AB47-87EA-A68ABB94282D</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="55F2DDA9-CC4E-3C17-7B91-A7FD2ECACDFB">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>32F35C63-A50A-FB7A-CC6D-B7EF466B35D0</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="comuna" id="DBFEE728-7A64-A0BE-8CA3-1FDB978AEA40">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>E71F9A8B-199C-2516-D414-C19B1D35C9BB</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="3419FE19-7869-5F81-F601-B35078FBBACD">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>E411D41E-9712-2A95-B4E9-03388CB5C314</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B9729A59-0D41-D4F8-FB15-DDA3E8843080" name="RESIDENCIA_PK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>5837F107-140F-F519-19D1-5A1BFC310FB3</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3E06AFC7-D185-13BB-37B8-19A193E0B0DD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

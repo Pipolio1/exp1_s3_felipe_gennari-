@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="219EA056-FDA9-2ABE-58F1-FD0543CCFDF1" name="PERMANENTE">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>B9F786B5-7CC6-17CE-D5EB-587D0E23E350</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="4ACA0246-1428-A38F-B716-7010520BC5B6">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>4C329B6E-217A-22E7-9035-F5379DBC8F8C</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DB728FDA-17BE-10D7-76C6-CE43BA285BAF" referredColumn="3A311D3D-3E7E-2BDC-C6FA-F7FC63CE2163"/>
+</associations>
+</Column>
+<Column name="historial_clinico" id="BA267762-8EC2-65A7-B37D-D5EBDBA3AD6D">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>3A83D6E7-43DD-DDCA-7069-317E4F7549A3</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4701CA92-A15F-4B8E-44AC-09E55DA1C6AB" name="PERMANENTE_PK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>2E6F3454-6F96-4099-F833-503CD879B20A</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4ACA0246-1428-A38F-B716-7010520BC5B6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="52745A34-89A0-58B4-5FD6-04E71BD2D3B2" name="PERMANENTE_RESIDENTE_FK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>A3DCA0A1-8A44-3B97-FF62-1D26C11CCC63</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4ACA0246-1428-A38F-B716-7010520BC5B6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

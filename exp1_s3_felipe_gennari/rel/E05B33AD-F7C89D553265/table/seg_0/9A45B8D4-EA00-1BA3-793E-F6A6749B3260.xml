@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9A45B8D4-EA00-1BA3-793E-F6A6749B3260" name="MEDICO">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>2C372E7E-7365-2D4D-5419-B60CAAA45C1F</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="64224069-63A5-5757-B310-BFCB75347119">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>4C329B6E-217A-22E7-9035-F5379DBC8F8C</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A0C96326-BBE1-24A1-C669-0A8C723A7592" referredColumn="1FBB24C1-3D25-02E7-4048-10C9F3AF11CD"/>
+</associations>
+</Column>
+<Column name="especialidad" id="FBA04612-2D3E-3981-C1B0-E431780C8EA8">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>C025AC4E-5848-8D15-8302-8E0746403649</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MEDICO_rut" id="1911B329-30F3-2EE5-B9D4-DED1AACE3933">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>D017DF5E-DE74-675B-C073-E8E4E3E81F7B</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="95CAFADD-4603-5883-D65C-E44F470DF385" referredColumn="64224069-63A5-5757-B310-BFCB75347119"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="86F6194A-4836-AE36-9AC5-0DE94CF55D74" name="MEDICO_PK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>2E6F3454-6F96-4099-F833-503CD879B20A</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="64224069-63A5-5757-B310-BFCB75347119"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="04CBD9B1-02EB-FF02-3B09-D47E24B2F2FC" name="MEDICO_PERSONAL_FK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>767A25F9-6216-27AF-449A-09CC6C630E31</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="64224069-63A5-5757-B310-BFCB75347119"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="48A7CFE1-8F11-463F-5843-7F763CCABB9C" name="MEDICO_MEDICO_FK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>B897AB74-CA01-2B46-25DB-44D67F1D1DDD</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1911B329-30F3-2EE5-B9D4-DED1AACE3933"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

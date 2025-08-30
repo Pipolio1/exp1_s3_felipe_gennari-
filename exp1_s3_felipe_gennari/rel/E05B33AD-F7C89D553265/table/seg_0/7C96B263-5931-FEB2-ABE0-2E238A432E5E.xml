@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7C96B263-5931-FEB2-ABE0-2E238A432E5E" name="CUIDADOR">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>BA46FF39-39EB-2B5E-8C1A-6047AB3BAEC0</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="4A1D5BEC-9DB1-1EAA-B192-61826CEA7E91">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>4C329B6E-217A-22E7-9035-F5379DBC8F8C</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="08C67AFE-41D2-815B-CC56-2283D7F64C35" referredColumn="1FBB24C1-3D25-02E7-4048-10C9F3AF11CD"/>
+</associations>
+</Column>
+<Column name="funcion" id="B3D96D09-977C-7214-34EF-019A1AD04020">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>09824A86-FCCC-28E8-CB39-E09663CAF975</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E488E2B6-BE28-EA34-8FD6-473DC2B90CDE" name="CUIDADOR_PK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>2E6F3454-6F96-4099-F833-503CD879B20A</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4A1D5BEC-9DB1-1EAA-B192-61826CEA7E91"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="28E0966B-ECB9-FA21-B403-DC55B3AE9596" name="CUIDADOR_PERSONAL_FK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>6DA0A6BC-1062-9DA7-05E5-5A43C5962105</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4A1D5BEC-9DB1-1EAA-B192-61826CEA7E91"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

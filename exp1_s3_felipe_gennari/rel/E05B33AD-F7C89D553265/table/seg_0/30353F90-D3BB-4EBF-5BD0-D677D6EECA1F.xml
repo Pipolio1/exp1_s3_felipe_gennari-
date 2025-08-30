@@ -1,0 +1,122 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="30353F90-D3BB-4EBF-5BD0-D677D6EECA1F" name="RESIDENTE">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>B706AD74-21AC-42A7-DAA7-DE52039A75CE</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="3A311D3D-3E7E-2BDC-C6FA-F7FC63CE2163">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>4C329B6E-217A-22E7-9035-F5379DBC8F8C</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A32C9D59-065F-8137-A91C-81B893180809" referredColumn="E156B216-F5BB-D5AC-2ACF-88ECB4B5DBD2"/>
+</associations>
+</Column>
+<Column name="autonomia" id="0011A6F0-BEFC-7419-5AE5-75AE889CDD44">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>7419B447-8DED-39A4-6D24-329A59E502EC</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_residencia" id="6068F962-3944-4C13-2AC8-4C096E3CEF61">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>3E45F94B-18A5-C86B-29CD-DCB0D1799D19</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="HABITACION_codigo_habitacion" id="A747DD3B-DAC9-6818-FD77-F6D2644A3564">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>CD09641A-DC89-9D42-EC90-4AAD567926E6</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A13AE551-E95B-B067-995D-9F759117449E" referredColumn="B979545C-E2EE-C818-E610-CA62AB88FAA6"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9E54F622-EE19-DA8D-DCE2-2EFD9ABDC4A8" name="RESIDENTE_PK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>2E6F3454-6F96-4099-F833-503CD879B20A</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3A311D3D-3E7E-2BDC-C6FA-F7FC63CE2163"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8F4AEFDB-29A8-A28D-97B0-C546DCC4A9B6" name="RESIDENTE_PKv1">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>30851854-AB79-97D8-1603-D1799EA3FA71</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+</ind_PK_UK>
+<ind_PK_UK id="7CFCC99B-573B-F28A-6249-26A0AFE4261A" name="RESIDENTE__IDX">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>78BCF82B-A3BD-734A-7A71-E23264A3A191</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="A747DD3B-DAC9-6818-FD77-F6D2644A3564"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="23819B30-5E5A-228B-C5C8-DCF2298557AF" name="RESIDENTE_PERSONA_FK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>0D20121C-A241-A89A-96E5-C47B086BB9DD</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3A311D3D-3E7E-2BDC-C6FA-F7FC63CE2163"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0388DC88-45A2-50A0-0AC5-41E1FA03D078" name="RESIDENTE_HABITACION_FK">
+<createdBy>Usuario</createdBy>
+<createdTime>2025-08-30 06:41:09 UTC</createdTime>
+<generatorID>78BCF82B-A3BD-734A-7A71-E23264A3A191</generatorID>
+<ownerDesignName>exp1_s3_felipe_gennari</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A747DD3B-DAC9-6818-FD77-F6D2644A3564"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
